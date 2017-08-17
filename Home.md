@@ -3,4 +3,4 @@ Welcome to the flutsch wiki!
 This wiki is structured in the following general categories:
 * [Type System](Type-System)
 * Interfaces
-* Random Ideas that did not yet make it into the language
+* [Random ideas](Random-Ideas) that did not yet make it into the language
