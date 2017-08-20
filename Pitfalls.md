@@ -3,6 +3,11 @@ This page is a collection of the problems identified in those languages.
 
 # SystemVerilog
 
+## Large Number of Keywords
+SystemVerilog in particular has hundreds of keywords. Most designers (including me) don't even know what most of those keywords mean. Similarly, most tools only implement a small subset of all keywords which makes it difficult for a designer to judge if a keyword is safe to use.
+
+For the sanity of all people involved, the number of keywords should be kept small.
+
 ## Weak Type System
 A weak type system is a big drawback in HDL as problems may only surface very late in the simulation or synthesis flow.
 
