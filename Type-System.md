@@ -1,6 +1,10 @@
+FLUTSCH is strongly typed language.
+
+## Bit Widths
 All types are either 1 bit wide or have an arbitrary width >= 1.
 
-Flutsch is strongly typed language.
+Types of arbitrary widths do not have a direction, e.g. `logic [32]`. This is in contrast to other HDLs that describe types like this: `logic [31:0]`. In FLUTSCH a types index always starts at 0 and the type's width is explicitly given. Multi-dimensional types (or arrays) are supported.
+
 
 ## 2-State vs 4-State Logic Types
 As hardware is intrinsically 4-state (meaning 0,1,X,U), FLUTSCH supports 4-state logic.
