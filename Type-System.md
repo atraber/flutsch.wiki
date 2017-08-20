@@ -1,3 +1,21 @@
 All types are either 1 bit wide or have an arbitrary width >= 1.
 
-Flutsch is strongly typed language
+Flutsch is strongly typed language.
+
+## 2-State vs 4-State Logic Types
+As hardware is intrinsically 4-state (meaning 0,1,X,U), FLUTSCH supports 4-state logic.
+
+There are 2-state types and 4-state types, and one has to explicitly change between 4 to 2 state logic types. E.g. one has to cast a `logic[32]` type to `Option<int[32]>`, where `Option<T>` wraps a 2-state type so that it can represent a 4-state type.
+From there one can use `.unwrap()` on the signal to remove the `Option<T>` wrapper and get the pure 2-state value.
+
+A similar idea is to use MaybeUndefined-Types
+
+    let input: logic[32];
+    let index: int<32>? = input.to_int();
+    if let Valid(idx) = index {
+        for i in 0..idx {
+            /* do stuff */
+        }
+    } else {
+        output = (others => 'U');
+    }
