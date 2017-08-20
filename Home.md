@@ -3,5 +3,6 @@ Welcome to the flutsch wiki!
 This wiki is structured in the following general categories:
 * [Type System](Type-System)
 * Interfaces
+* Package and IP Management
 * [Random ideas](Random-Ideas) that did not yet make it into the language
 * [Pitfalls](Pitfalls) that should be avoided (What Would SystemVerilog Not Do)
