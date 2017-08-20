@@ -23,3 +23,6 @@ A similar idea is to use MaybeUndefined-Types
     } else {
         output = (others => 'U');
     }
+
+## Type Modifiers
+Clocks and resets are special signals and should be treated as such. Therefor there is a type modifier in FLUTSCH that marks them as such. Most operations are not possible on clocks and resets, as combinational logic on clocks and resets is usually a bad idea. Use `unsafe { /* ... */ }` to disable the compile time checks if you need such combinational logic.
