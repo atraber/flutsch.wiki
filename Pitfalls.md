@@ -16,3 +16,6 @@ In Verilog and SystemVerilog there are a lot of implicit dependencies on 32-bit 
 
 ## Packed and unpacked array dimensions
 The concept of packed and unpacked arrays makes no sense in hardware and is a pure software simulation construct. As it has no impact on the synthesized hardware, it should not matter for a designer what dimension he or she chooses.
+
+## Cluttering the Global Namespace
+In Verilog everything is by default in the global namespace which leads to frequent name clashes. Libraries are an attempt to solve this issue, but they are cumbersome and difficult to use
