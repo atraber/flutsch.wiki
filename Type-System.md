@@ -1,7 +1,7 @@
 FLUTSCH is strongly typed language.
 
 ## Bit Widths
-All types are either 1 bit wide or have an arbitrary width >= 1.
+The primitive types (`logic`, `int`) are 1 bit wide. To form words, these types can be aggregated into an array (`logic[32]`, `int[32]`). The array width can be any integer number; if it is zero or negative, the type behaves like a `void` or `null` type. Type checking is still performed, and assigning a `int[-3]` to an `int[-4]` is still an error. We expect this regularity to simplify parametrised designs.
 
 Types of arbitrary widths do not have a direction, e.g. `logic [32]`. This is in contrast to other HDLs that describe types like this: `logic [31:0]`. In FLUTSCH a types index always starts at 0 and the type's width is explicitly given. Multi-dimensional types (or arrays) are supported.
 
